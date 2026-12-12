@@ -1,0 +1,333 @@
+[
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-03",
+        "description": "A Russian ballistic missile strikes a shopping center in Kyiv, Ukraine, killing four people and wounding 26 others.",
+        "links": [
+            {
+                "source": "(AP)",
+                "url": "https://apnews.com/article/russia-ukraine-war-daylight-attacks-c46876006df0b3579938a48d934652c6"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-03",
+        "description": "Four senior officers of the Syrian Armed Forces, including the commander of the Syrian Navy, are killed and seven others are injured in a Houthi attack at a naval base in Saudi Arabia. The Syrian defense ministry's acknowledgement of the deaths is the first official confirmation that Syrian soldiers were stationed in Saudi Arabia.",
+        "links": [
+            {
+                "source": "(AP)",
+                "url": "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937"
+            },
+            {
+                "source": "(Reuters)",
+                "url": "https://www.reuters.com/world/middle-east/several-syrian-officers-killed-military-exercise-saudi-arabia-syria-says-2026-12-03/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-03",
+        "description": "A pregnant woman is killed and a boy is injured in a shooting at a shopping mall in Suphan Buri province, Thailand.",
+        "links": [
+            {
+                "source": "(Bangkok Post)",
+                "url": "https://www.bangkokpost.com/thailand/general/3365771/two-wounded-in-suphan-buri-shopping-mall-shooting"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-03",
+        "description": "The upper house of the Indian Parliament passes a bill to expand the Lok Sabha from 550 to 850 seats. The bill now heads to the state legislatures for ratification.",
+        "links": [
+            {
+                "source": "(AP)",
+                "url": "https://apnews.com/article/india-parliament-delimitation-modi-boundaries-election-gerrymandering-8cc0a99f68b8a9b778668dc35bf1d019"
+            },
+            {
+                "source": "(Reuters)",
+                "url": "https://www.reuters.com/world/india/indias-parliament-approves-landmark-bill-expand-legislatures-2026-12-03/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-03",
+        "description": "The Ethiopian parliament approves constitutional amendments to shift the country from a parliamentary system to a presidential system. Incumbent prime minister Abiy Ahmed plans to become president in April 2027.",
+        "links": [
+            {
+                "source": "(Reuters)",
+                "url": "https://www.reuters.com/world/africa/ethiopias-prime-minister-abiy-become-president-following-constitutional-changes-2026-12-03/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-03",
+        "description": "Saudi forces intercept a Houthi missile targeting Downtown Riyadh, with falling debris striking an office building and injuring at least four people.",
+        "links": [
+            {
+                "source": "(AFP via France 24)",
+                "url": "https://www.france24.com/en/live-news/20261203-attack-hits-heart-of-saudi-capital-for-first-time-in-houthi-war"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-03",
+        "description": "The government of Nepal officially declares 3,915 people who went missing during the floods in August (consisting of 3,292 Nepalis and 623 foreigners) as deceased, allowing their families to seek compensation for their deaths.",
+        "links": [
+            {
+                "source": "(ITV)",
+                "url": "https://www.itv.com/news/2026-12-03/thousands-missing-in-nepals-august-inundation-declared-dead-by-authorities"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-03",
+        "description": "At least 3 people are killed and 15 other are injured, including several who jumped from windows to escape, after a fire breaks out in a shopping mall in Sylhet, Bangladesh.",
+        "links": [
+            {
+                "source": "(The Business Standard)",
+                "url": "https://www.tbsnews.net/bangladesh/fire-breaks-out-al-hamra-shopping-city-sylhets-zindabazar-11-firefighting-units-deployed"
+            },
+            {
+                "source": "(New Age)",
+                "url": "https://www.newagebd.net/post/country/325782/another-victim-of-sylhet-shopping-mall-fire-dies-death-toll-reaches-three"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-03",
+        "description": "France's National Assembly votes 134–0, with 49 abstentions, to approve a bill to create a joint committee with Haiti to assess the indemnity imposed by France in 1825 for the country's independence, and to examine possible restitution. The bill will be submitted to the Senate.",
+        "links": [
+            {
+                "source": "(The Haitian Times)",
+                "url": "https://haitiantimes.com/2026/12/03/french-lawmakers-approve-haiti-indemnity-restitution-bill/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-03",
+        "description": "Denmark signs an agreement to join France's nuclear deterrence force while maintaining the independence of France's nuclear forces and respecting Denmark's existing nuclear weapons policy.",
+        "links": [
+            {
+                "source": "(Reuters)",
+                "url": "https://www.reuters.com/world/europe/denmark-says-it-will-sign-nuclear-deterrence-plan-with-france-2026-12-03/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-03",
+        "description": "Mexican authorities arrest four municipal presidents from the State of Mexico, including those of Valle de Bravo, Villa Guerrero, Jilotzingo, and Texcaltitlán, as part of a nationwide investigation campaign to crack down corruption.",
+        "links": [
+            {
+                "source": "(Bloomberg News)",
+                "url": "https://www.bloomberg.com/news/articles/2026-12-03/mexico-arrests-four-mayors-in-sheinbaum-crackdown-on-corruption"
+            },
+            {
+                "source": "(SonoraPresente)",
+                "url": "https://sonorapresente.com/en/2026/12/operation-swarm-shakes-up-state-of-mexico-four-mayors-and-nine-officials-and-former-officials-arrested/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-03",
+        "description": "The Supreme Court of South Korea upholds a five-year prison sentence for former first lady Kim Keon Hee, the wife of ousted president Yoon Suk Yeol, on charges of accepting bribery in exchange for political favors.",
+        "links": [
+            {
+                "source": "(AP)",
+                "url": "https://apnews.com/article/south-korea-kim-keon-hee-prison-gifts-874fa43cb39ad60ebffcd7fc0a6b8951"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-03",
+        "description": "In a joint operation with Germany, the Czech Republic, and the United States, Serbian police arrest two Russian citizens suspected of running an illegal cryptocurrency money laundering operation, and seize electronic equipment and around US$21,900 in cryptocurrencies and $22,000 of cash in Euros, Russian rubles, and Serbian dinars.",
+        "links": [
+            {
+                "source": "(AP)",
+                "url": "https://apnews.com/article/serbia-arrests-russian-citizens-crypto-money-laundering-d46eab91055b200d093f4ba2eb31372c"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-03",
+        "description": "Venezuelan opposition leader and disputed president of Venezuela Edmundo González announces he is returning to Venezuela from exile in Spain.",
+        "links": [
+            {
+                "source": "(The Straits Times)",
+                "url": "https://www.straitstimes.com/world/europe/venezuelan-opposition-leader-gonzalez-returning-home-from-spain"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-03",
+        "description": "The German government summons the Russian ambassador Sergey Nechayev in response to a Russian drone strike in Kyiv which damaged the German embassy the day before. German defence minister Boris Pistorius says the incident is part of a wider hybrid warfare campaign being waged against Europe by Vladimir Putin.",
+        "links": [
+            {
+                "source": "(Reuters)",
+                "url": "https://www.reuters.com/world/germany-summon-russian-ambassador-after-drone-incident-kyiv-2026-12-03/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    }
+]

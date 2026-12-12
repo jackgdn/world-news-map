@@ -1,0 +1,346 @@
+[
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-04",
+        "description": "The casualty toll from the riots in Jayapura and Paniai Regency in Indonesia's Papua region increases to 62 people killed and 69 others injured.",
+        "links": [
+            {
+                "source": "(Al Jazeera)",
+                "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-04",
+        "description": "A small plane of unclear origin drops a large amount of anti-governmental leaflets over Havana, Cuba. Cuban authorities call the incident a violation of national airspace, and scrambles fighter jets to respond.",
+        "links": [
+            {
+                "source": "(AP)",
+                "url": "https://apnews.com/article/plane-drops-leaflets-havana-cuba-8991c5f12875641005808e54c48c29de"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-04",
+        "description": "Five people are killed in an accident at the All-Russian Scientific Research Institute of Experimental Physics nuclear facility in Sarov, Nizhny Novgorod Oblast, Russia.",
+        "links": [
+            {
+                "source": "(NBC)",
+                "url": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-04",
+        "description": "The Shiveluch stratovolcano in Kamchatka Krai, Russia, erupts following months of seismic activity, ejecting an ash column 10 kilometres above sea level.",
+        "links": [
+            {
+                "source": "(Times Now News)",
+                "url": "https://www.timesnownews.com/world/europe/russias-shiveluch-volcano-erupts-sends-10-km-high-ash-column-into-the-sky-article-156612457"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-04",
+        "description": "Austria announces that it will expand compulsory military service for its male citizens from six months to nine months starting from January 2027, citing the growing threat posed by Russian military aggression as the reason for the extension.",
+        "links": [
+            {
+                "source": "(Reuters)",
+                "url": "https://www.reuters.com/world/austria-extend-compulsory-military-service-nine-months-2026-12-04/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-04",
+        "description": "Hundreds of demonstrators march through Yangon and Mandalay, Myanmar, in protest of the International Court of Justice's ruling in the Rohingya genocide case. The march was organized by the Patriotic Myanmar Monks Union and the Nationalist Brothers and Sisters group.",
+        "links": [
+            {
+                "source": "(Al Jazeera)",
+                "url": "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-04",
+        "description": "A United States F-16 Fighting Falcon crashes near the Strait of Hormuz. The pilot is rescued by a drone boat.",
+        "links": [
+            {
+                "source": "(BBC News)",
+                "url": "https://www.bbc.com/news/articles/ck868y92xjy6o"
+            },
+            {
+                "source": "(CBS News)",
+                "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-04",
+        "description": "The Seoul High Court reduces former South Korean president Yoon Suk Yeol's prison sentence from 30 to 23 years for ordering drone incursions into North Korea to provoke tensions and justify his December 2024 declaration of martial law.",
+        "links": [
+            {
+                "source": "(AFP via France 24)",
+                "url": "https://www.france24.com/en/live-news/20261204-south-korea-cuts-ex-president-s-jail-term-for-drone-flights-to-north-1"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-04",
+        "description": "The Hong Kong High Court sentences model Abby Choi's ex-husband, his father, and his brother to life imprisonment for murdering Choi and dismembering her body in February 2023 following a financial dispute.",
+        "links": [
+            {
+                "source": "(AFP via France 24)",
+                "url": "https://www.france24.com/en/live-news/20261204-three-sentenced-to-life-for-murder-dismemberment-of-hong-kong-model"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-04",
+        "description": "John Bolton, former national security adviser to United States president Donald Trump, is sentenced to six months imprisonment for leaking classified information.",
+        "links": [
+            {
+                "source": "(AFP)",
+                "url": "https://www.afp.com/en/us-ex-national-security-advisor-bolton-sentenced-six-months-prison"
+            },
+            {
+                "source": "(Politico)",
+                "url": "https://www.politico.com/news/2026/12/04/john-bolton-sentence-classified-information"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-04",
+        "description": "Uzbekistan's ruling Liberal Democratic Party unanimously elects Saida Mirziyoyeva, the eldest daughter and chief of staff of President Shavkat Mirziyoyev, as its leader and renames itself the New Uzbekistan Party.",
+        "links": [
+            {
+                "source": "(AFP via RFI)",
+                "url": "https://www.rfi.fr/en/international-news/20261204-uzbek-president-s-daughter-elected-ruling-party-leader"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-04",
+        "description": "In cricket, South African batsman Lhuan-dre Pretorius becomes the youngest male cricketer to record centuries in all three international formats at 20 years and 252 days, scoring 124 runs in a One Day International against Bangladesh.",
+        "links": [
+            {
+                "source": "(AFP)",
+                "url": "https://www.afp.com/en/pretorius-completes-full-house-international-centuries-20"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-04",
+        "description": "Three BGB personnel and one Army personnel killed in an ambush by the Kuki-Chin National Front in Bandarban, Bangladesh, with one BGB personnel and two civilians taken hostage.",
+        "links": [
+            {
+                "source": "(Prothom Alo)",
+                "url": "https://en.prothomalo.com/amp/story/bangladesh/ayp7atl1j7"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-04",
+        "description": "Six gunmen are killed by Israeli troops in southern Syria, after they fired at an Israeli drone. A helicopter is also hit by small-arms fire.",
+        "links": [
+            {
+                "source": "(Reuters)",
+                "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-armed-suspects-southern-syria-2026-12-04/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-04",
+        "description": "Twenty-six people are killed and ten others are hospitalized after a semi-trailer truck caught fire inside a tunnel on the G15 Shenyang–Haikou Expressway in Fujian, China. Police detain five people, including the truck driver.",
+        "links": [
+            {
+                "source": "(AFP)",
+                "url": "https://www.afp.com/en/china-tunnel-fire-kills-26-worlds-deadliest-years"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-04",
+        "description": "A Brazilian federal court provisionally authorizes social platform Discord to resume live streaming services exclusively for users verified as adults, following a nationwide suspension imposed in August 2026 after a 13-year-old girl died by suicide.",
+        "links": [
+            {
+                "source": "(AFP via The Manila Times)",
+                "url": "https://www.manilatimes.net/2026/12/05/world/americas-emea/brazil-court-allows-discord-livestreams-suspended-over-teen-death/2484133"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    }
+]

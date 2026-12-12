@@ -1,0 +1,23 @@
+[
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-12",
+        "description": "Several people are injured, and multiple buildings are damaged after a series of explosions are reported at the Prva Iskra munitions factory in the Barič settlement of Belgrade, Serbia.",
+        "links": [
+            {
+                "source": "(Kyiv Independent)",
+                "url": "https://kyivindependent.com/massive-blasts-rock-serbias-belgrade-in-possible-factory-explosion/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    }
+]
