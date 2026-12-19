@@ -1,0 +1,463 @@
+[
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-17",
+        "description": "South Korean airline Asiana Airlines merges with Korean Air after taking its final flight.",
+        "links": [
+            {
+                "source": "(Yonhap)",
+                "url": "https://m-en.yna.co.kr/view/AEN20261216002551320"
+            },
+            {
+                "source": "(Korean Air Newsroom)",
+                "url": "https://news.koreanair.com/2026년-12월-17일-통합-대한항공-출범-대한민국-항공산업/"
+            },
+            {
+                "source": "(NHK)",
+                "url": "https://www3.nhk.or.jp/nhkworld/news/20261217de92778/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-17",
+        "description": "British variety store Poundland is rescued from closure in a last-minute deal preventing the closure of all its stores in the United Kingdom and Ireland and the loss of around 10,500 jobs. The Gordon Brothers confirm that Poundland was bought from them by Blackburn-based businessman Mohmed Salim Ismail Patel, co-founder of the Adhan property group.",
+        "links": [
+            {
+                "source": "(BBC News)",
+                "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-17",
+        "description": "Rescuers locate fifteen more bodies inside a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 33.",
+        "links": [
+            {
+                "source": "(Al Jazeera)",
+                "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-17",
+        "description": "The United States Congress votes to override the veto of Donald Trump on releasing more Epstein files.",
+        "links": [
+            {
+                "source": "(RTÉ)",
+                "url": "https://www.rte.ie/news/us/2026/1217/1603194-trump-epstein/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-17",
+        "description": "The Philippine Senate votes 15–4 with one abstention to convict vice president Sara Duterte for betrayal of public trust and culpable violation of the constitution, removing her from the position, and perpetually disqualifying her from holding public office.",
+        "links": [
+            {
+                "source": "(AFP)",
+                "url": "https://www.afp.com/en/senate-votes-oust-philippine-vp-duterte-office"
+            },
+            {
+                "source": "(Rappler)",
+                "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-17",
+        "description": "Iran attacks at least eight tankers transiting the Strait of Hormuz in the past 24 hours, the most in a single day since the start of the war.",
+        "links": [
+            {
+                "source": "(Al Jazeera and AFP)",
+                "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-17",
+        "description": "Protests are held by residents in Taiz, Yemen, against the government's failure to break the siege of the city by the Houthis.",
+        "links": [
+            {
+                "source": "(The National)",
+                "url": "https://www.thenationalnews.com/news/mena/2026/12/17/protests-in-yemens-taiz-as-un-warns-of-humanitarian-catastrophe/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-17",
+        "description": "Djiboutian president Ismaïl Omar Guelleh announces that seven people are missing after the attack the previous day on the tanker Lilac, and that the navy and coast guard are conducting a search and rescue operation with the assistance of French forces in the country.",
+        "links": [
+            {
+                "source": "(AP)",
+                "url": "https://apnews.com/article/djibouti-saudi-oil-tanker-lilac-sinking-gulf-of-aden-bab-el-mandeb-red-sea-c2cf5500fe2f465c4c482bcc134e4cfc"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-17",
+        "description": "The Malian military announces it rescued 18 Chinese mining workers after they were abducted by an unidentified armed group from two Chinese-owned mining sites in the Bougouni Region.",
+        "links": [
+            {
+                "source": "(AP)",
+                "url": "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-17",
+        "description": "A drone attack against a military outpost in Yumbo, Valle del Cauca Department, Colombia, kills one soldier and wounds three.",
+        "links": [
+            {
+                "source": "(Semana in Spanish)",
+                "url": "https://www.semana.com/nacion/cali/articulo/atentado-terrorista-contra-vehiculo-del-ejercito-en-yumbo-valle-del-cauca/202615/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-17",
+        "description": "Nigeria experiences a major widespread power outage across the country following the failure of its national power grid.",
+        "links": [
+            {
+                "source": "(AP)",
+                "url": "https://apnews.com/article/nigeria-electricity-power-grid-collapse-blackout-622ef37ceca68c456f36c0c2e4c375ec"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-17",
+        "description": "Nineteen people are killed, including eight children, and 12 more injured during a landslide caused by heavy rain in Huancavelica, Peru.",
+        "links": [
+            {
+                "source": "(Reuters)",
+                "url": "https://www.reuters.com/business/environment/least-13-dead-peru-landslide-triggered-by-heavy-rains-andean-region-2026-12-17/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-17",
+        "description": "At least 18 Palestinians are killed and over 160,000 refugee tents are damaged in flooding caused by winter storms in the Gaza Strip.",
+        "links": [
+            {
+                "source": "(AA)",
+                "url": "https://www.aa.com.tr/en/middle-east/-gaza-storms-kill-at-least-18-palestinians-affect-over-500-000-displaced-people-officials/4162680"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-17",
+        "description": "The Woolwich Crown Court in the United Kingdom sentences two Iranian men to four and nine years in prison respectively after convicting them of spying on Iran International journalists in London to assist the Islamic Revolutionary Guard Corps.",
+        "links": [
+            {
+                "source": "(AP)",
+                "url": "https://apnews.com/article/britain-iran-spying-tehran-sepahvand-manesh-journalists-50ed14bae827a5213a9731840204b694"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-17",
+        "description": "The United States Congress votes to override president Donald Trump's veto of the Epstein Files Transparency Act II.",
+        "links": [
+            {
+                "source": "(BBC News)",
+                "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo"
+            },
+            {
+                "source": "(The Guardian)",
+                "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-17",
+        "description": "The Iraqi Counter Terrorism Service seizes 181 drones and other military equipment at a warehouse in Baghdad, Iraq, amid a crackdown on Kata'ib Hezbollah and other Iran-backed Iraqi militias.",
+        "links": [
+            {
+                "source": "(AFP via Iran International)",
+                "url": "https://www.iranintl.com/en/202612178860"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-17",
+        "description": "British prime minister Andy Burnham announces his proposal to replace the 700-year-old unelected House of Lords with an elected senate.",
+        "links": [
+            {
+                "source": "(BBC News)",
+                "url": "https://www.bbc.com/news/articles/c50mddrpy3j4o"
+            },
+            {
+                "source": "(CNN)",
+                "url": "https://www.cnn.com/2026/12/17/uk/britain-house-of-lords-replaced-senate-intl"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-17",
+        "description": "Gemma Arias-Vasquez becomes the first woman chief minister of Gibraltar after the resignation of Fabian Picardo.",
+        "links": [
+            {
+                "source": "(Euronews)",
+                "url": "https://www.euronews.com/2026/12/17/gemma-arias-vasquez-becomes-gibraltars-first-female-chief-minister"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-17",
+        "description": "At least 30 people, including seven with gunshot wounds, are injured when Awami League supporters clash with security forces while marching toward a police station in Zajira Upazila, Shariatpur District, Bangladesh, amid exchanges of gunfire and more than 100 crude bomb explosions.",
+        "links": [
+            {
+                "source": "(National Herald)",
+                "url": "https://www.nationalheraldindia.com/international/bangladesh-30-injured-in-clashes-between-awami-league-security-forces"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-17",
+        "description": "A U.S. official says some Cuban leaders have asked the United States for help to leave the country amid an ongoing blockade, deepening economic crisis in the country, nationwide blackouts and the threat by the U.S. government of a military invasion.",
+        "links": [
+            {
+                "source": "(AFP via France 24)",
+                "url": "https://www.france24.com/en/live-news/20261217-some-cuba-leaders-have-asked-us-for-help-to-leave-country-us-official"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-17",
+        "description": "Around 150 people are hospitalized after a cholera outbreak is reported in Mozambique.",
+        "links": [
+            {
+                "source": "(AP)",
+                "url": "https://apnews.com/article/mozambique-cholera-outbreak-water-food-2ae0262826374c7fb162fb4352fda1e0"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    }
+]

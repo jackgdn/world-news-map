@@ -1,0 +1,266 @@
+[
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-12",
+        "description": "Several people are injured, and multiple buildings are damaged after a series of explosions are reported at the Prva Iskra munitions factory in the Barič settlement of Belgrade, Serbia.",
+        "links": [
+            {
+                "source": "(Kyiv Independent)",
+                "url": "https://kyivindependent.com/massive-blasts-rock-serbias-belgrade-in-possible-factory-explosion/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-12",
+        "description": "Israeli attacks across the Gaza Strip kill at least six Palestinians, including a pregnant woman and her husband in al-Mawasi, Khan Younis, and several in Jabalia.",
+        "links": [
+            {
+                "source": "(Al Jazeera)",
+                "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-12",
+        "description": "The Bangladesh Air Force shoots down an unidentified flying object at an altitude of 22,000 feet inside Bangladeshi airspace.",
+        "links": [
+            {
+                "source": "(Daily Sun)",
+                "url": "https://www.daily-sun.com/bangladesh/914449/air-force-downs-unidentified-flying-object-ispr"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-12",
+        "description": "A series of explosions at the Prva Iskra munitions factory in Barič, Belgrade, Serbia, kills at least 11 people, wounds over 1,600 others, and causes damage to several nearby buildings.",
+        "links": [
+            {
+                "source": "(AP)",
+                "url": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-12",
+        "description": "One child is killed and two civilians are injured after bomb-like objects explode at five locations in Faridpur District, Bangladesh, with locals alleging that a low-flying helicopter dropped unidentified objects in the area.",
+        "links": [
+            {
+                "source": "(Dhaka Tribune)",
+                "url": "https://www.dhakatribune.com/bangladesh/nation/427370/child-killed-two-injured-in-faridpur-explosions?hl=en-US"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-12",
+        "description": "King Philippe accepts the resignation of Belgian prime minister Bart De Wever following budget negotiations failure. De Wever assumes a caretaker position until a new prime minister is appointed.",
+        "links": [
+            {
+                "source": "(AP)",
+                "url": "https://apnews.com/article/belgium-prime-minister-resigns-budget-economy-7387c2c0395712eb8b83150719cc2684"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-12",
+        "description": "The Iranian Islamic Revolutionary Guard Corps says that a supertanker carrying more than two million barrels of crude oil struck a naval mine and caught fire in the southern Strait of Hormuz after taking an unauthorized route, leaving the vessel abandoned with heavy engine room damage.",
+        "links": [
+            {
+                "source": "(Dawn)",
+                "url": "https://www.dawn.com/news/2050884/supertanker-with-2m-barrel-oil-explodes-in-hormuz"
+            },
+            {
+                "source": "(Middle East Monitor)",
+                "url": "https://www.middleeastmonitor.com/20261212-supertanker-catches-fire-after-striking-naval-mine-in-hormuz-irans-irgc"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-12",
+        "description": "At least nine people are injured when a 14-vehicle collision causes a fire in the Carlin Tunnel in Elko County, Nevada, United States. State governor Joe Lombardo subsequently declares a state of emergency due to the blockage of the I-80 and US 93 highways.",
+        "links": [
+            {
+                "source": "(KVTN)",
+                "url": "https://www.2news.com/news/local/gov-lombardo-declares-state-of-emergency-after-carlin-tunnel-crash-westbound-80-reopens/article_1699c5fa-df15-427d-ac59-b6c267f8473b.html"
+            },
+            {
+                "source": "(Elko Daily Free Press)",
+                "url": "https://elkodaily.com/news/local/article_e5a3f018-3f85-401e-a1d2-10425bffbcb1.html"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-12",
+        "description": "In figure skating, Japanese skater Mao Shimada wins her first senior ISU Grand Prix Final women's singles title in Chongqing, China, with a personal best of 247.42 points, ahead of compatriots Ami Nakai and Mone Chiba.",
+        "links": [
+            {
+                "source": "(AFP)",
+                "url": "https://www.afp.com/en/teenager-shimada-shines-win-isu-grand-prix-final-gold"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-12",
+        "description": "In college football, Ohio State Buckeyes wide receiver Jeremiah Smith wins the 2026 Heisman Trophy.",
+        "links": [
+            {
+                "source": "(ESPN)",
+                "url": "https://www.espn.com/college-football/story/_/id/50765428/ohio-state-wr-jeremiah-smith-adds-heisman-trophy-resume"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-12",
+        "description": "In archery, Russia's Aldar Tsybikzhapov wins gold at the I Archery Singapore Stage of the 2027 Hyundai Indoor Archery World Series",
+        "links": [
+            {
+                "source": "(World Archery)",
+                "url": "https://www.worldarchery.sport/news/202747/tsybikzhapov-secures-maiden-title-holds-korean-challenge-singapore-indoor-world-series"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-12",
+        "description": "At least two people are killed and more than 50 others are injured in clashes between two rival groups over local dominance and control of a village mosque committee in Nabiganj Upazila, Habiganj District, Bangladesh, triggering further arson and vandalism.",
+        "links": [
+            {
+                "source": "(The Daily Star)",
+                "url": "https://www.thedailystar.net/news/news/another-man-dies-after-mosque-committee-control-dispute-habiganj-4362371"
+            },
+            {
+                "source": "(The Daily Star 2)",
+                "url": "https://www.thedailystar.net/news/crime-justice/news/man-killed-clash-habiganj-4359136"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    }
+]
