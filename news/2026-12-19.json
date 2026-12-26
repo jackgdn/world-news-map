@@ -1,0 +1,303 @@
+[
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-19",
+        "description": "Ukrainian drones attack the Rostvertol military helicopter manufacturing plant in Rostov-on-Don, Russia.",
+        "links": [
+            {
+                "source": "(Kyiv Post)",
+                "url": "https://www.kyivpost.com/post/93429"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-19",
+        "description": "Israeli attacks kill eight Palestinians in the Gaza Strip, including a girl and a man who died from wounds sustained the previous night. Three other people are killed in an Israeli strike on a police station in Khan Younis.",
+        "links": [
+            {
+                "source": "(AFP via Anadolu Agency)",
+                "url": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386"
+            },
+            {
+                "source": "(Al Jazeera)",
+                "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-19",
+        "description": "Seven people are killed and 20 others are wounded by Saudi airstrikes in Sanaa, Houthi-controlled Yemen.",
+        "links": [
+            {
+                "source": "(Al Jazeera)",
+                "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-19",
+        "description": "Saudi Arabia \"takes action\" against three vessels in Yemeni waters that it accused of smuggling weapons to the Houthis.",
+        "links": [
+            {
+                "source": "(Reuters)",
+                "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-19",
+        "description": "At least nine people are killed and over 100 others are injured in clashes between Awami League supporters and security forces in Muksudpur Upazila, Gopalganj District, and Rajoir Upazila, Madaripur District, Bangladesh.",
+        "links": [
+            {
+                "source": "(The Business Standard)",
+                "url": "https://www.tbsnews.net/bangladesh/death-toll-rises-7-al-activists-law-enforcers-clash-gopalganj-madaripur-1637221"
+            },
+            {
+                "source": "(Reuters)",
+                "url": "https://www.reuters.com/world/asia-pacific/five-people-killed-scores-hurt-bangladesh-clashes-ap-reports-2026-12-19/"
+            },
+            {
+                "source": "(The Hindu)",
+                "url": "https://www.thehindu.com/news/international/former-bangladesh-sheikh-hasina-return-updates/article71843878.ece"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-19",
+        "description": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of current Prime Minister Gadi Eisenkot.",
+        "links": [
+            {
+                "source": "(AP)",
+                "url": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9"
+            },
+            {
+                "source": "(Ynet News)",
+                "url": "https://www.ynetnews.com/article/r1m3z2ezql"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-19",
+        "description": "French interior minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests and riots involving about 73,000 protesters in Paris and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
+        "links": [
+            {
+                "source": "(AFP via France 24)",
+                "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students"
+            },
+            {
+                "source": "(Reuters)",
+                "url": "https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-19",
+        "description": "US intelligence believes Russia's military intelligence service, the GRU, was behind the deadly explosions at the Serbian explosives factory in Barič according to a New York Times report.",
+        "links": [
+            {
+                "source": "(The New York Times)",
+                "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html?eafs_enabled=false"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-19",
+        "description": "The death toll from the explosion in a coal mine in Asansol, West Bengal, India, rises to 50, while around eight others are ‌missing. State chief minister Suvendu Adhikari announces that six of ten individuals accused, including the managing director of the private company operating the mine, have been arrested.",
+        "links": [
+            {
+                "source": "(Reuters)",
+                "url": "https://www.reuters.com/world/india/hopes-fade-survivors-india-coal-mine-blast-with-42-dead-2026-12-19/"
+            },
+            {
+                "source": "(The Times of India)",
+                "url": "https://timesofindia.indiatimes.com/india/missing-cctv-registers-found-cm-suvendu-adhikari-gives-update-as-6-held-in-chinakuri-blast-34-of-42-bodies-out/amp_articleshow/136879282.cms"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-19",
+        "description": "Four Pakistani nationals are killed and two others are injured in an attack in Darkas, Sistan and Baluchestan province, Iran.",
+        "links": [
+            {
+                "source": "(Dawn)",
+                "url": "https://www.dawn.com/news/2052591"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-19",
+        "description": "Five people are killed after a pickup truck crashes into a tree in San Lorenzo, Guimaras, Philippines, while heading to Jordan.",
+        "links": [
+            {
+                "source": "(Manila Bulletin)",
+                "url": "https://mb.com.ph/2026/12/19/5-killed-in-guimaras-road-crash"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-19",
+        "description": "At least 15 people are injured in clashes between members of the Bangladesh Nationalist Party and its student wing, Chhatra Dal, in Satkhira District, Bangladesh.",
+        "links": [
+            {
+                "source": "(The Business Standard)",
+                "url": "https://www.tbsnews.net/bangladesh/15-injured-clashes-between-two-groups-over-local-dominance-satkhira-1637786"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-19",
+        "description": "Four people are killed and four others are abducted in two bandit attacks in Lokoja, Kogi State, Nigeria.",
+        "links": [
+            {
+                "source": "(The Punch)",
+                "url": "https://punchng.com/gunmen-kill-four-rustle-cattle-in-kogi-community/"
+            },
+            {
+                "source": "(Daily Trust)",
+                "url": "https://dailytrust.com/suspected-bandits-kill-4-abduct-4-others-in-kogi/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    }
+]
