@@ -1,0 +1,396 @@
+[
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-29",
+        "description": "The Ivory Coast deploys 750 military personnel to Haiti to join the United Nations Gang Suppression Force, marking the country's first military deployment outside of Africa.",
+        "links": [
+            {
+                "source": "(UPI)",
+                "url": "https://www.upi.com/Top_News/World-News/2026/12/29/1671798559056/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-29",
+        "description": "The Philippine labor and employment department, announcing its jurisdiction over a dispute involving AirAsia Philippines, suspends the airline's planned layoff of 235 employees on January 1, 2027, as well as a labor strike by the pilots' union scheduled on December 31.",
+        "links": [
+            {
+                "source": "(Philippine Daily Inquirer)",
+                "url": "https://newsinfo.inquirer.net/2365138/dole-steps-in-to-halt-airasia-layoffs-avert-dec-31-strike/"
+            },
+            {
+                "source": "(The Philippine Star)",
+                "url": "https://www.philstar.com/business/2026/12/29/2579839/dole-halts-airasia-philippines-job-cuts-bars-pilots-strike"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-29",
+        "description": "At least 23 people are killed when a record-breaking 75-hour continuous snowfall causes multiple snow avalanches and a rockslide in Jammu and Kashmir, India.",
+        "links": [
+            {
+                "source": "(India Today)",
+                "url": "https://www.indiatoday.in/india/jammu-and-kashmir/story/kashmir-snowfall-16-dead-avalanches-rockslide-sonamarg-evacuations-3070566-2026-12-29"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-29",
+        "description": "The government of Tamil Nadu, India declares a state of emergency across all 38 districts due to widespread drought, and allocates Rs 6,000 crore (US$640.7 million) for relief efforts.",
+        "links": [
+            {
+                "source": "(India Today)",
+                "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-drought-all-38-districts-rs-6000-crore-relief-ptag-3070606-2026-12-29"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-29",
+        "description": "Four people are killed and twelve others are injured when a bus collides with a truck in Nadi, Ba Province, Fiji.",
+        "links": [
+            {
+                "source": "(Fiji Times)",
+                "url": "https://www.fijitimes.com.fj/four-dead-12-critically-injured-in-nadi-bus-and-truck-accident/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-29",
+        "description": "Hundreds of people gather outside the United States embassy in Nicosia, Cyprus, to protest against the American military strikes on Cuba, condemning the intervention as a violation of the United Nations Charter and of Cuba's sovereignty.",
+        "links": [
+            {
+                "source": "(Cyprus Mail)",
+                "url": "https://cyprus-mail.com/2026/12/29/protest-outside-us-embassy-against-strikes-on-cuba"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-29",
+        "description": "Iran warns the South Korean navy that it will be held responsible for the consequences of expanding its naval operations closer to the Strait of Hormuz, after the Korean parliament approved the move following months of pressure from the United States.",
+        "links": [
+            {
+                "source": "(Reuters)",
+                "url": "https://www.reuters.com/world/asia-pacific/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-2026-12-29/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-29",
+        "description": "The Houthis update the death toll from the Saudi Arabian airstrike on Mocha, Yemen, to 37 people killed.",
+        "links": [
+            {
+                "source": "(Al Jazeera)",
+                "url": "https://www.aljazeera.com/amp/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+            },
+            {
+                "source": "(Reuters)",
+                "url": "https://www.reuters.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-reported-saudi-strike-yemens-mocha-2026-12-28/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-29",
+        "description": "The U.S. Federal Aviation Administration scales back its ban on airlines traveling to and from Cuba following U.S. strikes a day earlier.",
+        "links": [
+            {
+                "source": "(Miami Herald)",
+                "url": "https://www.miamiherald.com/news/business/article318773303.html"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-29",
+        "description": "The Cameroonian defense ministry reports that twelve soldiers were killed over the weekend in an ambush by Islamist militants near Lake Chad.",
+        "links": [
+            {
+                "source": "(AP)",
+                "url": "https://apnews.com/article/cameroon-attack-militants-deaths-lake-chad-afe0bb42265de002235423e21a7663e7"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-29",
+        "description": "At least three people are killed by fallen trees caused by a winter storm in Rockbridge County, Virginia, and Clarkstown, New York, United States.",
+        "links": [
+            {
+                "source": "(AP)",
+                "url": "https://apnews.com/article/severe-weather-rain-snow-3c6b66334a3cbdc896a82e4e8771250b"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-29",
+        "description": "A Kyrgyz parliamentary committee advances a bill to prohibit surrogacy for foreign nationals and impose prison sentences of eight to 20 years for violations, following the discovery of 22 infants born through surrogacy at a residence in Bishkek.",
+        "links": [
+            {
+                "source": "(AFP via France 24)",
+                "url": "https://www.france24.com/en/live-news/20261229-kyrgyzstan-moves-to-tighten-laws-as-surrogacy-scandal-grips-country"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-29",
+        "description": "Sıla Usar İncirli becomes the prime minister of Northern Cyprus, leading a coalition comprising the Republican Turkish Party and the Communal Democracy Party, the territory's first government since 2019 to support the reunification of Cyprus.",
+        "links": [
+            {
+                "source": "(AFP via RFI)",
+                "url": "https://www.rfi.fr/en/international-news/20261229-north-cyprus-new-pro-reunification-govt-takes-office"
+            },
+            {
+                "source": "(Al Jazerra)",
+                "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-29",
+        "description": "The South Korean health and welfare ministry projects that the country will end 2026 without approving any foreign adoption of South Korean children to nonrelatives, marking the first time in seven decades that the practice has halted, following the government's takeover of adoption services from private agencies in July 2025 and its ratification of the Hague Adoption Convention.",
+        "links": [
+            {
+                "source": "(AP)",
+                "url": "https://apnews.com/article/south-korea-zero-foreign-adoptions-2026-6ea4ff36fab4b5eb8ced24c257332156"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-29",
+        "description": "The 10th Jebtsundamba Khutuktu is formally enthroned as the reincarnation of the Jebtsundamba Khutuktu during a ceremony at Gandantegchinlen Monastery in Ulaanbaatar, Mongolia. In response, the government of China calls on the government of Mongolia to oppose the influence of the 14th Dalai Lama in the country.",
+        "links": [
+            {
+                "source": "(AFP)",
+                "url": "https://www.afp.com/en/mongolia-enthrones-boy-buddhist-leader-risking-china-ire"
+            },
+            {
+                "source": "(AP)",
+                "url": "https://apnews.com/article/mongolia-buddhist-tibetan-spiritual-leader-bogd-4fc12cee3e64941ac0de39ee17a47a57"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-29",
+        "description": "Iraqi prime minister Ali al-Zaidi orders formations of the militia Harakat Hezbollah al-Nujaba to be detached and placed under the command of the Popular Mobilization Forces, as part of a campaign against Iranian-backed factions.",
+        "links": [
+            {
+                "source": "(The National)",
+                "url": "https://www.thenationalnews.com/news/mena/2026/12/29/iraq-pm-orders-pmfs-baghdad-belt-command-and-12th-brigade-to-split-from-iran-backed-nujaba-militia/"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-29",
+        "description": "Brazilian football player Diógenes, his 11-month-old son, his mother, and the child's nanny are killed in a speedboat accident off Armação dos Búzios, Rio de Janeiro, Brazil. Rescuers recover 25 survivors, most with minor injuries.",
+        "links": [
+            {
+                "source": "(AFP)",
+                "url": "https://www.afp.com/en/santos-goalkeeper-diogenes-and-baby-son-among-four-killed-speedboat-accident"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    },
+    {
+        "status": "poi_fetch_failed",
+        "date": "2026-12-29",
+        "description": "41 people are killed and 71 others are injured when an overloaded truck crashes in Old Gawu, Nigeria.",
+        "links": [
+            {
+                "source": "(AP)",
+                "url": "https://apnews.com/article/nigeria-road-crash-f655e84e5d482b623e5b22f4025f91c0"
+            }
+        ],
+        "poi": {
+            "country": null,
+            "state": null,
+            "city": null,
+            "institution": null
+        },
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        }
+    }
+]
